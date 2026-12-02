@@ -1,0 +1,27 @@
+{
+  "label": "Сделать платформу неоновой и перенести в Workspace",
+  "actions": [
+    {
+      "action": "set_properties",
+      "path": "Workspace/SpawnArea/Platform",
+      "properties": {
+        "Material": "Neon",
+        "Color": { "type": "Color3", "value": "#00E5FF" },
+        "Transparency": 0.1
+      }
+    },
+    {
+      "action": "clone",
+      "path": "Workspace/SpawnArea/Platform",
+      "name": "PlatformCopy",
+      "parent": "Workspace"
+    },
+    {
+      "action": "set_properties",
+      "path": "Workspace/PlatformCopy",
+      "properties": {
+        "CFrame": { "type": "CFrame", "value": { "position": [40, 0.5, 0], "rotation": [0, 45, 0] } }
+      }
+    }
+  ]
+}

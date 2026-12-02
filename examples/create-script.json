@@ -1,0 +1,13 @@
+{
+  "label": "Создать серверный скрипт",
+  "stopOnError": true,
+  "actions": [
+    {
+      "action": "create",
+      "parent": "ServerScriptService",
+      "className": "Script",
+      "name": "CoinCollector",
+      "source": "local Players = game:GetService(\"Players\")\n\nPlayers.PlayerAdded:Connect(function(player)\n\tprint(\"Welcome, \" .. player.Name)\nend)\n"
+    }
+  ]
+}

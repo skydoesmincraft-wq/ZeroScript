@@ -1,0 +1,6 @@
+{
+  "label": "Посмотреть структуру Workspace",
+  "actions": [
+    { "action": "get_tree", "path": "Workspace", "depth": 2 }
+  ]
+}

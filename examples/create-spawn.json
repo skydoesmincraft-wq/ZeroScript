@@ -1,0 +1,44 @@
+{
+  "label": "Создать платформу спавна",
+  "actions": [
+    {
+      "action": "create",
+      "parent": "Workspace",
+      "className": "Model",
+      "name": "SpawnArea",
+      "children": [
+        {
+          "className": "Part",
+          "name": "Platform",
+          "properties": {
+            "Size": { "type": "Vector3", "value": [24, 1, 24] },
+            "Position": { "type": "Vector3", "value": [0, 0.5, 0] },
+            "Anchored": true,
+            "Material": "Enum.Material.Grass",
+            "Color": { "type": "Color3", "value": "#4CAF50" }
+          }
+        },
+        {
+          "className": "SpawnLocation",
+          "name": "Spawn",
+          "properties": {
+            "Size": { "type": "Vector3", "value": [6, 1, 6] },
+            "CFrame": { "type": "CFrame", "value": { "position": [0, 1.1, 0] } },
+            "Anchored": true,
+            "Neutral": true,
+            "Transparency": 0.3
+          }
+        },
+        {
+          "className": "PointLight",
+          "name": "Glow",
+          "properties": {
+            "Brightness": 2,
+            "Range": 30,
+            "Color": { "type": "Color3", "value": [255, 240, 200] }
+          }
+        }
+      ]
+    }
+  ]
+}

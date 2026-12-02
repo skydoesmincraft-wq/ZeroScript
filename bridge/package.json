@@ -1,0 +1,19 @@
+{
+  "name": "zeroscript-bridge",
+  "version": "0.1.0",
+  "description": "Local bridge between AI agents and the ZeroScript Roblox Studio plugin",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "bin": {
+    "zeroscript": "cli.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/bridge.test.js",
+    "check-examples": "for f in ../examples/*.json; do node cli.js check \"$f\" || exit 1; done"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

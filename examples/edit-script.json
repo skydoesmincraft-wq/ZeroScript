@@ -1,0 +1,12 @@
+{
+  "label": "Обновить исходник скрипта",
+  "actions": [
+    { "action": "get_source", "path": "ServerScriptService/CoinCollector" },
+    {
+      "action": "set_source",
+      "path": "ServerScriptService/CoinCollector",
+      "source": "print(\"CoinCollector updated\")\n"
+    },
+    { "action": "select", "paths": ["Workspace/SpawnArea"] }
+  ]
+}

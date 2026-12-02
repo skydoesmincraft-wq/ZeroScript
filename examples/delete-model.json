@@ -1,0 +1,6 @@
+{
+  "label": "Удалить тестовую копию",
+  "actions": [
+    { "action": "delete", "path": "Workspace/PlatformCopy" }
+  ]
+}
